@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 1 Expense App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>รายรับรายจ่าย</h1>
+
+    <section class="form-box">
+      <input id="titleInput" type="text" placeholder="เช่น ซื้อข้าว" />
+      <input id="amountInput" type="number" placeholder="จำนวนเงิน" />
+
+      <select id="typeInput">
+        <option value="expense">รายจ่าย</option>
+        <option value="income">รายรับ</option>
+      </select>
+
+      <button id="addButton">เพิ่มรายการ</button>
+    </section>
+
+    <section class="summary">
+      <p>รายรับรวม: <span id="incomeTotal">0</span> บาท</p>
+      <p>รายจ่ายรวม: <span id="expenseTotal">0</span> บาท</p>
+      <p>คงเหลือ: <span id="balanceTotal">0</span> บาท</p>
+    </section>
+
+    <ul id="transactionList"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
